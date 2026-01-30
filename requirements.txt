@@ -1,4 +1,4 @@
-# Sentinel IDP System - Phase 1 Dependencies
+# Sentinel IDP System - Dependencies
 
 # Core - Fuzzy String Matching
 thefuzz>=0.22.1
@@ -7,14 +7,20 @@ python-Levenshtein>=0.25.1
 # Data Validation
 pydantic>=2.5.0
 
+# API Backend
+fastapi>=0.100.0
+uvicorn>=0.23.0
+
+# Document Processing - OCR
+easyocr>=1.7.0
+pdf2image>=1.16.3
+Pillow>=10.0.0
+
+# LLM Integration
+groq>=0.4.0
+
 # Testing
 pytest>=7.4.0
 pytest-cov>=4.1.0
-
-# Future Phases (commented for reference)
-# fastapi>=0.100.0
-# uvicorn>=0.23.0
-# easyocr>=1.7.0
-# sentence-transformers>=2.2.0
 # chromadb>=0.4.0
 # langgraph>=0.0.20
